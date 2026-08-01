@@ -1,0 +1,167 @@
+---
+
+id: GDD-001
+title: Player Experience
+status: Draft
+version: 0.1.0
+owner: Product Team
+approved_by: Founder
+last_updated: 2026-08-01
+depends_on:
+
+* GDD-000
+* PROD-001
+* ADR-0001
+* ADR-0002
+* ADR-0003
+
+---
+
+# GDD-001 — Player Experience
+
+## Purpose
+
+Dokumen ini mendefinisikan pengalaman yang harus dirasakan pemain ketika memainkan Football Career Lite.
+
+Dokumen ini **tidak** menjelaskan implementasi teknis, rumus, atau algoritma. Seluruh keputusan teknis akan dijelaskan pada Engine Specification.
+
+---
+
+# Design Goal
+
+Football Career Lite harus membuat pemain merasa bahwa mereka benar-benar menjalani perjalanan karier seorang pesepak bola, bukan sekadar menaikkan angka statistik.
+
+Setiap sesi bermain harus menghasilkan cerita yang layak untuk dikenang.
+
+---
+
+# Primary Experience Pillars
+
+## 1. Sense of Growth
+
+Pemain harus merasakan perkembangan yang jelas sepanjang karier.
+
+Growth tidak hanya berarti peningkatan atribut, tetapi juga peningkatan status dalam dunia sepak bola.
+
+Contoh:
+
+* Dipromosikan ke tim utama.
+* Menjadi pemain inti.
+* Dipanggil tim nasional.
+* Transfer ke klub yang lebih besar.
+* Menjadi kapten tim.
+* Memecahkan rekor pribadi.
+
+### Design Rule
+
+Setiap musim harus memberikan setidaknya satu bentuk perkembangan yang dapat dirasakan pemain.
+
+---
+
+## 2. Sense of Achievement
+
+Pemain harus merasa bahwa setiap pencapaian diperoleh melalui proses.
+
+Prestasi tidak boleh terasa instan atau diberikan secara cuma-cuma.
+
+Contoh:
+
+* Debut profesional.
+* Gol pertama.
+* Assist pertama.
+* Player of the Match.
+* Juara liga.
+* Top Scorer.
+* Ballon d'Or.
+
+### Design Rule
+
+Prestasi harus menjadi hasil dari konsistensi, bukan keberuntungan semata.
+
+---
+
+## 3. Sense of Identity
+
+Pemain harus memiliki identitas yang berkembang selama karier.
+
+Identitas dibentuk oleh gaya bermain, keputusan, statistik, dan reputasi.
+
+Contoh identitas:
+
+* Clinical Finisher
+* Pressing Forward
+* Super Sub
+* Club Legend
+* Wonderkid
+* Big Match Player
+
+### Design Rule
+
+Permainan harus mampu membuat dua pemain dengan Overall yang sama memiliki cerita dan identitas yang berbeda.
+
+---
+
+# Supporting Experience Pillars
+
+Primary Experience didukung oleh dua sistem utama.
+
+## Meaningful Consequences
+
+Setiap keputusan pemain harus memiliki konsekuensi yang dapat dirasakan dalam perjalanan karier.
+
+Konsekuensi dapat muncul secara langsung maupun beberapa pertandingan kemudian.
+
+---
+
+## Meaningful Uncertainty
+
+Sepak bola selalu memiliki unsur ketidakpastian.
+
+Probability Influence Engine dan Visible Dice digunakan untuk menciptakan variasi hasil tanpa menghilangkan rasa keadilan.
+
+---
+
+# Emotional Journey
+
+Selama satu karier, pemain diharapkan mengalami berbagai fase emosi.
+
+* Harapan saat memulai dari akademi.
+* Gugup menjelang debut.
+* Bangga ketika menjadi starter.
+* Frustrasi saat cedera.
+* Bahagia saat memenangkan trofi.
+* Puas ketika pensiun sebagai legenda.
+
+Game harus mampu menghasilkan perjalanan emosional tersebut secara alami melalui sistem simulasi.
+
+---
+
+# Player Stories
+
+Setelah menyelesaikan satu karier, pemain idealnya mampu menceritakan pengalaman seperti:
+
+* "Aku hampir pensiun karena cedera, tetapi berhasil kembali dan menjuarai liga."
+* "Aku gagal menjadi starter di klub besar lalu memilih pindah ke klub kecil dan menjadi legenda di sana."
+* "Aku tidak pernah memenangkan Ballon d'Or, tetapi menjadi kapten klub selama sepuluh musim."
+
+Tidak ada dua cerita karier yang benar-benar sama.
+
+---
+
+# Design Validation Checklist
+
+Setiap fitur baru harus menjawab pertanyaan berikut.
+
+* Apakah fitur ini memperkuat Sense of Growth?
+* Apakah fitur ini memperkuat Sense of Achievement?
+* Apakah fitur ini memperkuat Sense of Identity?
+
+Jika jawabannya **tidak** untuk ketiganya, fitur tersebut tidak boleh menjadi bagian dari MVP tanpa alasan yang sangat kuat.
+
+---
+
+# Exit Criteria
+
+Dokumen ini dianggap selesai apabila seluruh sistem gameplay pada GDD berikutnya mampu memperkuat minimal satu Primary Experience Pillar.
+
+Status dokumen tetap **Draft** hingga seluruh seri GDD selesai dan dilakukan review menyeluruh.

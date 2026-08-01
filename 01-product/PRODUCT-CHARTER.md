@@ -203,3 +203,204 @@ Football Career Lite dinyatakan berhasil apabila mampu membuat pemain berkata:
 > "Aku ingin memulai satu karier lagi dan melihat bagaimana hasilnya jika kali ini aku mengambil keputusan yang berbeda."
 
 Dokumen ini menjadi referensi utama seluruh proses desain dan pengembangan Football Career Lite.
+
+# 13. MVP Definition
+
+## Purpose
+
+Bab ini mendefinisikan ruang lingkup Minimum Viable Product (MVP) Football Career Lite.
+
+Seluruh pengembangan versi pertama permainan wajib mengikuti batasan yang ditetapkan pada dokumen ini.
+
+Fitur di luar MVP tidak boleh dikerjakan sebelum seluruh fitur MVP selesai dan stabil.
+
+---
+
+# MVP Objectives
+
+Versi pertama Football Career Lite bertujuan untuk membuktikan bahwa:
+
+* Core Career Loop terasa menyenangkan.
+* Probability Influence Engine bekerja secara konsisten.
+* Keputusan pemain benar-benar memengaruhi perjalanan karier.
+* Pemain terdorong untuk memulai Career baru setelah menyelesaikan Career pertama.
+
+MVP bukan bertujuan menghadirkan seluruh ide, tetapi memvalidasi inti permainan.
+
+---
+
+# Included in MVP
+
+## Career
+
+* Character Creation
+* Academy Career
+* Professional Career
+* Retirement
+
+---
+
+## Weekly Gameplay
+
+* Weekly Hub
+* Weekly Focus (maksimal dua Activity)
+* World Events
+* Match Preview
+* Weekly Report
+
+---
+
+## Match
+
+* Probability Influence Engine (PIE)
+* Visible Dice
+* Match Simulation
+* Match Result
+* Player Rating
+
+---
+
+## Player
+
+* Attributes
+* Traits
+* Potential
+* Form
+* Fitness
+* Morale
+* Reputation
+
+---
+
+## Progression
+
+* Attribute Growth
+* Career Timeline
+* Promotion
+* Transfer
+* Injury
+* Awards
+
+---
+
+## Competition
+
+* League
+* Cup Competition (opsional untuk MVP jika waktu memungkinkan)
+
+---
+
+## Save System
+
+* Save Career
+* Continue Career
+* Career Summary
+
+---
+
+# Excluded from MVP
+
+Fitur berikut **tidak boleh** menjadi bagian dari MVP.
+
+## Online
+
+* Multiplayer
+* PvP
+* Leaderboard
+* Cloud Save
+
+---
+
+## Visual
+
+* Real-time Match
+* 3D Animation
+* Stadium Exploration
+* Character Customization Lanjutan
+
+---
+
+## Management
+
+* Club Management
+* Financial Management
+* Stadium Management
+* Staff Management
+
+---
+
+## Lifestyle
+
+* House System
+* Relationship System
+* Social Media System
+* Sponsorship System
+* Vehicle System
+
+---
+
+## Advanced Systems
+
+* Dynamic Weather Simulation Lanjutan
+* Transfer Negotiation Mendalam
+* Agent System
+* Youth Scouting Mendalam
+
+---
+
+# Release Roadmap
+
+## MVP
+
+Membuktikan bahwa Core Career Loop menyenangkan.
+
+---
+
+## Alpha
+
+Menambahkan variasi konten.
+
+Contoh:
+
+* Activity baru
+* Event baru
+* Trait baru
+
+---
+
+## Beta
+
+Memperkaya dunia permainan.
+
+Contoh:
+
+* Agent
+* Sponsor
+* Cup Competition yang lebih kompleks
+
+---
+
+## Full Release
+
+Menambahkan sistem yang memperluas pengalaman tanpa mengubah fondasi gameplay.
+
+---
+
+# MVP Acceptance Criteria
+
+MVP dinyatakan selesai apabila seluruh kondisi berikut terpenuhi.
+
+* Seluruh Core Career Loop dapat dimainkan tanpa bug kritis.
+* Satu Career dapat dimainkan dari Academy hingga Retirement.
+* Probability Influence Engine menghasilkan simulasi yang konsisten.
+* Seluruh fitur MVP terintegrasi.
+* Seluruh proses Save dan Load berjalan dengan baik.
+* Tidak ada placeholder pada fitur utama.
+
+---
+
+# Golden Rule
+
+> **Jika sebuah fitur tidak memperkuat Core Career Loop, maka fitur tersebut tidak masuk MVP.**
+
+Seluruh ide baru wajib dievaluasi berdasarkan aturan ini sebelum masuk ke backlog pengembangan.

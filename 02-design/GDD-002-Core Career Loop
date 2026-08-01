@@ -1,0 +1,288 @@
+---
+
+id: GDD-002
+title: Core Career Loop
+status: Draft
+version: 0.1.0
+owner: Product Team
+approved_by: Founder
+last_updated: 2026-08-01
+depends_on:
+
+* GDD-000
+* GDD-001
+* PROD-001
+* PROD-002
+* ADR-0001
+* ADR-0002
+* ADR-0003
+
+---
+
+# GDD-002 — Core Career Loop
+
+## Purpose
+
+Dokumen ini mendefinisikan siklus utama permainan (Core Career Loop) yang menjadi fondasi seluruh gameplay Football Career Lite.
+
+Seluruh fitur dalam permainan harus memperkuat atau mendukung Career Loop ini.
+
+---
+
+# Design Goal
+
+Pemain harus merasakan bahwa setiap minggu adalah bagian dari perjalanan karier yang lebih besar.
+
+Gameplay tidak berfokus pada satu pertandingan, tetapi pada perkembangan karier dari waktu ke waktu.
+
+---
+
+# Core Career Loop
+
+```text
+Set Season Goal
+
+↓
+
+Start New Week
+
+↓
+
+Choose Weekly Focus (Max. 2)
+
+↓
+
+World Simulation
+
+↓
+
+Match Day
+
+↓
+
+Visible Dice
+
+↓
+
+Probability Influence Engine
+
+↓
+
+Match Result
+
+↓
+
+Weekly Report
+
+↓
+
+Career Progression
+
+↓
+
+Next Week
+```
+
+Loop ini berlangsung terus hingga Season berakhir.
+
+Setelah Season selesai, pemain memasuki Season berikutnya dengan kondisi dunia yang telah berubah.
+
+---
+
+# Phase 1 — Season Goal
+
+Di awal setiap Season, pemain memiliki target yang ingin dicapai.
+
+Contoh:
+
+* Menjadi Starter.
+* Bertahan di Tim Utama.
+* Mencetak 15 Gol.
+* Dipanggil Tim Nasional.
+* Mendapat kontrak baru.
+
+Season Goal memberikan arah terhadap seluruh keputusan selama satu musim.
+
+---
+
+# Phase 2 — Weekly Planning
+
+Setiap Week dimulai dengan melihat kondisi terkini.
+
+Informasi yang ditampilkan antara lain:
+
+* Kondisi fisik.
+* Morale.
+* Jadwal pertandingan.
+* Posisi klasemen.
+* Tujuan musim.
+* Informasi penting dari klub.
+
+Tujuan fase ini adalah membantu pemain menentukan prioritas minggu tersebut.
+
+---
+
+# Phase 3 — Weekly Focus
+
+Pemain memilih maksimal dua Activity.
+
+Contoh:
+
+* Recovery
+* Finishing Practice
+* Tactical Analysis
+* Team Chemistry
+* Mental Coaching
+* Personal Branding
+
+Setiap Activity memiliki manfaat dan trade-off.
+
+Tidak ada kombinasi yang selalu paling baik.
+
+---
+
+# Phase 4 — World Simulation
+
+Sebelum pertandingan berlangsung, dunia diperbarui.
+
+Contoh:
+
+* Pemain lain berkembang.
+* Klub lain melakukan transfer.
+* Rekan setim mengalami cedera.
+* Pelatih mengubah formasi.
+* Media memberikan tekanan.
+
+Dunia terus bergerak meskipun pemain tidak melakukan interaksi.
+
+---
+
+# Phase 5 — Match Day
+
+Match merupakan puncak gameplay setiap Week.
+
+Pemain melihat lawan, kondisi tim, dan informasi penting sebelum pertandingan dimulai.
+
+Pemain tidak mengontrol pertandingan secara langsung.
+
+---
+
+# Phase 6 — Visible Dice
+
+Visible Dice memberikan unsur ketidakpastian.
+
+Pemain:
+
+1. Menekan START.
+2. Melihat angka berputar.
+3. Menekan STOP.
+
+Nilai Dice dikirim ke Probability Influence Engine sebagai modifier.
+
+---
+
+# Phase 7 — Probability Influence Engine
+
+PIE menghitung hasil pertandingan berdasarkan:
+
+* Attribute
+* Trait
+* Form
+* Fitness
+* Morale
+* Reputation
+* Weekly Focus
+* Opponent Strength
+* Match Context
+* Visible Dice Modifier
+
+Hasil simulasi ditentukan oleh PIE.
+
+---
+
+# Phase 8 — Match Result
+
+Pemain menerima hasil pertandingan.
+
+Contoh informasi:
+
+* Skor.
+* Rating.
+* Gol.
+* Assist.
+* Cedera.
+* Kartu.
+* Player of the Match.
+
+Narasi disusun berdasarkan hasil simulasi.
+
+---
+
+# Phase 9 — Weekly Report
+
+Setelah pertandingan selesai, pemain melihat perkembangan minggu tersebut.
+
+Contoh:
+
+* Attribute meningkat.
+* Morale berubah.
+* Reputation berubah.
+* Target musim diperbarui.
+* Timeline bertambah.
+
+Weekly Report menjadi jembatan menuju Week berikutnya.
+
+---
+
+# Phase 10 — Career Progression
+
+Setelah beberapa Week, dampak keputusan mulai terlihat.
+
+Contoh:
+
+* Dipromosikan.
+* Dicadangkan.
+* Dipanggil Tim Nasional.
+* Mendapat tawaran transfer.
+* Menjadi kapten.
+* Memperoleh penghargaan.
+
+Career Progression adalah hasil akumulasi seluruh keputusan pemain.
+
+---
+
+# Career Loop Principles
+
+Core Career Loop harus memenuhi prinsip berikut:
+
+* Setiap Week memiliki tujuan.
+* Setiap Week menghasilkan perubahan.
+* Setiap Match memberikan konsekuensi.
+* Setiap Season menghasilkan perkembangan.
+* Setiap Career menghasilkan cerita yang unik.
+
+---
+
+# Success Criteria
+
+Core Career Loop dianggap berhasil apabila pemain:
+
+* Selalu memiliki alasan untuk memainkan Week berikutnya.
+* Merasakan perkembangan yang konsisten.
+* Tidak merasa gameplay menjadi repetitif.
+* Memiliki cerita berbeda pada setiap Career.
+
+---
+
+# Validation Checklist
+
+Sebelum fitur baru ditambahkan ke permainan, lakukan validasi berikut.
+
+* Apakah fitur ini memperkuat Career Loop?
+* Apakah fitur ini memberikan keputusan yang bermakna?
+* Apakah fitur ini menciptakan perkembangan karier?
+* Apakah fitur ini meningkatkan replayability?
+
+Jika seluruh jawaban adalah "tidak", fitur tersebut tidak boleh menjadi bagian dari MVP.
+
+---
